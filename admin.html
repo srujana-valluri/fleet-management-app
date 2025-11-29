@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <select id="categoryFilter" class="filter-select">
+      <option value="All">All Categories</option>
+      <option value="Auto">Auto</option>
+      <option value="Car">Car</option>
+      <option value="Truck">Truck</option>
+      <option value="Bus">Bus</option>
+    </select>
+
+    <select id="availabilityFilter" class="filter-select">
+      <option value="All">All Availability</option>
+      <option value="Available">Available</option>
+      <option value="Unavailable">Unavailable</option>
+    </select>
+
+    <button id="clearFilter" class="btn-secondary">Clear Filter</button>
+  </nav>
+
+  <!-- LAYOUT -->
+  <div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar card-shadow">
+      <h3>Add Fleet</h3>
+
+      <input type="text" id="regNo" placeholder="Reg No">
+      <select id="category">
+        <option value="">Select Category</option>
+        <option value="Auto">Auto</option>
+        <option value="Car">Car</option>
+        <option value="Truck">Truck</option>
+        <option value="Bus">Bus</option>
+      </select>
+      <input type="text" id="driver" placeholder="Driver Name">
+      
+      <select id="available">
+        <option value="Available">Available</option>
+        <option value="Unavailable">Unavailable</option>
+      </select>
+
+      <button id="addFleet" class="btn-primary">Add Fleet</button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main id="fleetContainer" class="main-content"></main>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
